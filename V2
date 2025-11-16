@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/YamsG/AutoFishV1/refs/heads/main/AutoFishV1"))()
